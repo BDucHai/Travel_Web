@@ -100,15 +100,13 @@ const Navbar = ({ home }) => {
     return (
         <>
             <div
-                className={`${
-                    home
-                        ? "absolute bg-linear-to-b from-[#2d3435f2] to-[#3c4d5678] text-white"
-                        : "sticky top-0 bg-[#fff] text-[#000]"
+                className={`bg-[#F5F0E6] ${
+                    home ? "absolute text-[#243B32]" : "sticky top-0 text-[#243B32]"
                 } top-0 left-0 z-[800] py-[0.5rem] md:px-[2rem] w-full text-[1rem] ${
                     lang === "en" ? "xl:text-[1.15rem]" : "text-[1rem]"
                 }  font-roboto font-bold`}>
                 {/*Search and  I18 language */}
-                <div className="hidden lg:flex items-center justify-end px-[2rem]">
+                <div className="hidden lg:flex items-center justify-end px-[2rem] text-[#243B32]">
                     <div className="relative w-[16rem] mr-[1rem]">
                         <input
                             type="text"
@@ -121,23 +119,18 @@ const Navbar = ({ home }) => {
                             }}
                             placeholder={t("search")}
                             className={`w-full h-[2.5rem] pl-[2.5rem] pr-[1rem] rounded-full outline-none text-sm transition-all duration-300
-                            ${
-                                home
-                                    ? "bg-white/15 text-white placeholder:text-white/60 border border-white/20"
-                                    : "bg-black/5 text-black placeholder:text-black/50 border border-black/10"
-                            }
-
-                            backdrop-blur-xl
-                            focus:border-white/50
-                            focus:ring-2
-                            focus:ring-white/20
-                            shadow-lg
+                                bg-[#243b32] text-white placeholder:text-white/60 border border-white/20
+                                backdrop-blur-xl
+                                focus:border-white/50
+                                focus:ring-2
+                                focus:ring-white/20
+                                shadow-lg
                         `}
                         />
 
                         {/* Search icon */}
                         <CgSearch
-                            className={`absolute left-[0.9rem] top-1/2 -translate-y-1/2 w-[1.1rem] h-[1.1rem] pointer-events-none ${home ? "text-white/70" : "text-black/50"}`}
+                            className={`absolute left-[0.9rem] top-1/2 -translate-y-1/2 w-[1.1rem] h-[1.1rem] pointer-events-none text-white`}
                         />
 
                         {/* Loading */}
@@ -178,9 +171,7 @@ const Navbar = ({ home }) => {
                         )}
                     </div>
                     <div
-                        className={`flex items-center gap-1.5 p-1 rounded-full ${
-                            home ? "bg-white/10" : "bg-[#000]"
-                        } backdrop-blur-xl border border-white/20 shadow-lg`}>
+                        className={`flex items-center gap-1.5 p-1 px-3 rounded-full bg-[#243b32] backdrop-blur-xl border border-white/20 shadow-lg`}>
                         <Flags.US title="English" className="w-6 h-4 object-cover rounded-sm" />
 
                         {/* EN */}
@@ -213,27 +204,32 @@ const Navbar = ({ home }) => {
                 {/* Nav */}
                 <div className="flex justify-between items-center px-[1rem] md:px-0">
                     <div
-                        className="flex-1 lg:flex-[0.3] flex gap-2 items-center cursor-pointer"
+                        className="flex-1 lg:flex-[0.4] flex gap-2 items-center cursor-pointer"
                         onClick={() => navigate("/")}>
                         <img
                             src={imgGlobal.logo}
-                            className="w-[2rem] h-[2rem] lg:w-[3.1rem] lg:h-[3.1rem] object-cover bg-[#e5ebdf] rounded-full"
+                            className="w-[3rem] h-[3rem] lg:w-[5rem] lg:h-[5rem] object-cover"
                             alt="logo"
                         />
-                        <div>
+                        <div className="text-[#243b32] font-comor">
+                            <div className={`mt-[-2px] font-bold tracking-[0.18em] text-[1.2rem] lg:text-[1.5rem]`}>
+                                RÊVES
+                            </div>
                             <div
-                                className={`text-wrap text-[1rem] lg:text-[1.2rem] w-[60px] ${
-                                    home ? "text-[#f0f6cc]" : "text-dark"
-                                }`}>
-                                REVES INDOCHINE
+                                className={`mt-[-10px] font-bold tracking-[0.18em] text-[1.2rem] lg:text-[1.5rem] text-[#243b32]`}>
+                                INDOCHINE
+                            </div>
+                            <div className="hidden lg:flex items-center text-[#b89352] tracking-wider uppercase text-[0.4rem] lg:text-[0.6rem]">
+                                <div>{t("desc_logo")}</div>
                             </div>
                         </div>
                     </div>
-                    <div className="hidden lg:flex relative flex-1 items-center">
+                    <div className="hidden lg:flex relative flex-1 items-center justify-end text-[1rem]">
                         <div
-                            className={`px-4 py-2 rounded cursor-pointer ${
-                                home ? "hover-nav-color" : "text-dark hover:text-[#ef8d21]"
-                            } uppercase`}
+                            className={`px-4 py-2 cursor-pointer text-[#243b32] hover:text-[#ef8d21] uppercase [background-image:linear-gradient(#b89352,#b89352)]
+                                [background-size:2px_60%]
+                                [background-position:right_center]
+                                [background-repeat:no-repeat]`}
                             onMouseEnter={() => setOpenDetail({ open: true, pop: 1 })}
                             onMouseLeave={() => setOpenDetail({ open: false, pop: 0 })}>
                             {t("navbar.vietnam_tour")}
@@ -312,9 +308,10 @@ const Navbar = ({ home }) => {
 
                         {/* TRAVEL INFORMATION */}
                         <div
-                            className={`px-4 py-2 rounded cursor-pointer ${
-                                home ? "hover-nav-color" : "text-dark hover:text-[#ef8d21]"
-                            } uppercase`}
+                            className={`px-4 py-2 cursor-pointer text-[#243b32] hover:text-[#ef8d21] uppercase [background-image:linear-gradient(#b89352,#b89352)]
+                                [background-size:2px_60%]
+                                [background-position:right_center]
+                                [background-repeat:no-repeat]`}
                             onMouseEnter={() => setOpenDetail({ open: true, pop: 2 })}
                             onMouseLeave={() => setOpenDetail({ open: false, pop: 0 })}>
                             {t("navbar.travel_infor")}
@@ -410,25 +407,24 @@ const Navbar = ({ home }) => {
 
                         {/* About US */}
                         <div
-                            className={`px-4 py-2 rounded cursor-pointer ${
-                                home ? "hover-nav-color" : "text-dark hover:text-[#ef8d21]"
-                            } uppercase`}
+                             className={`px-4 py-2 cursor-pointer text-[#243b32] hover:text-[#ef8d21] uppercase [background-image:linear-gradient(#b89352,#b89352)]
+                                [background-size:2px_60%]
+                                [background-position:right_center]
+                                [background-repeat:no-repeat]`}
                             onClick={() => navigate("/about")}>
                             {t("about_us")}
                         </div>
 
                         {/* About US */}
                         <div
-                            className={`px-4 py-2 rounded cursor-pointer ${
-                                home ? "hover-nav-color" : "text-dark hover:text-[#ef8d21]"
-                            } uppercase`}
+                             className={`px-4 py-2 cursor-pointer text-[#243b32] hover:text-[#ef8d21] uppercase`}
                             onClick={() => navigate("/blog")}>
                             {t("blog")}
                         </div>
 
                         {/* Contact  */}
                         <div
-                            className="ml-auto px-5 py-2 rounded-full cursor-pointer uppercase font-semibold
+                            className="ml-8 px-5 py-2 rounded-full cursor-pointer uppercase font-semibold
                                     bg-white text-[#ef8d21]
                                     border border-[#ef8d21]
                                     shadow-sm shadow-black/10

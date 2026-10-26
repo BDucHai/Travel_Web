@@ -3,7 +3,7 @@
         "fr": "French",
         "en": "English"
     },
-    "vietnam_tour": "Vietnam Tour",
+    "vietnam_tour": "Vietnam Tours",
     "popular": "Popular",
     "day": "Day",
     "days": "Days",
@@ -16,6 +16,7 @@
     "priceFrom": "Price From",
     "tour_hightlight": "Tour Highlight",
     "gallery": "Gallery",
+    "desc_logo": "Destination management company in vietnam",
     "viewTour": "View Tour",
     "navbar": {
         "vietnam_tour": "vietnam tour",
@@ -75,7 +76,7 @@
     "by_duration": "By Duration",
     "by_style": "By Style",
     "follow": "Follow us",
-    "subcribe_ourletter": "Subcribe to our newsletter",
+    "subcribe_ourletter": "Subcribes to our newsletter",
     "read_more": "Read more",
     "review_see_all": "Review and see all",
 
