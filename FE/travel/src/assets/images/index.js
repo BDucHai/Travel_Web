@@ -24,7 +24,7 @@ import plant from "./plant.svg";
 import logo from "./logo.png";
 import bannerBlog from "./bannerBlog.jpg";
 import mountain from "./mountain.svg";
-import talk from "./talk.png";
+import talk from "./talk.svg";
 import userConnect from "./userconnect.svg";
 import chat from "./chat.svg";
 import date from "./date.svg";
