@@ -1,7 +1,7 @@
 // utils/session.js
 
 export const setSession = (user) => {
-    const expiry = new Date().getTime() + 10 * 24 * 60 * 60 * 1000;
+    const expiry = Date.now() + 86400000;
     const data = { user, expiry };
     localStorage.setItem("session", JSON.stringify(data));
 };

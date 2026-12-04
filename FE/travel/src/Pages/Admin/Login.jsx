@@ -16,7 +16,7 @@ export default function Login() {
     const [loading, setLoading] = useState(false);
 
     const handleLogin = async (e) => {
-        const expireTime = Date.now() + 3600000;
+        const expireTime = Date.now() + 86400000;
         e.preventDefault();
         setLoading(true);
 
@@ -32,7 +32,7 @@ export default function Login() {
                 roles: res?.roles,
                 expireTime,
             });
-            setSession({ username: res?.username, fullName: res?.fullName, roles: res?.roles });
+            setSession({ username: res?.username, fullName: res?.fullName, roles: res?.roles});
             localStorage.setItem("accessToken", res?.accessToken);
 
             const contactRes = await getContacts("/admin/contact-messages", {
