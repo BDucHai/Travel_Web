@@ -205,13 +205,12 @@ const AboutUs = () => {
                 </div>
 
                 {/* Our partner in France */}
-                <div className="text-center mt-[3.5rem] mb-[1rem] py-[0.5rem] text-[1.25rem] lg:text-[2rem] text-[#000] tracking-[1.5px] font-semibold uppercase">
+                {/* <div className="text-center mt-[3.5rem] mb-[1rem] py-[0.5rem] text-[1.25rem] lg:text-[2rem] text-[#000] tracking-[1.5px] font-semibold uppercase">
                     {t("aboutUs.our_partners_france")}
 
                     <hr className="mx-auto mt-[0.5rem] w-[4rem] border-2 text-[#efb771]" />
                 </div>
                 <div className="mx-auto mt-8 flex max-w-[520px] items-center justify-center gap-8 px-4">
-                    {/* Marco Vasco */}
                     <div className="flex h-[100px] w-[210px] items-center justify-center">
                         <img
                             src="https://res.cloudinary.com/ds7h9l4xo/image/upload/v1787373123/rco_vvuzpm.jpg"
@@ -220,10 +219,8 @@ const AboutUs = () => {
                         />
                     </div>
 
-                    {/* Divider */}
                     <div className="h-[55px] w-px shrink-0 bg-[#e5e0db]" />
 
-                    {/* FF Vélo */}
                     <div className="flex h-[100px] w-[210px] items-center justify-center">
                         <img
                             src="https://res.cloudinary.com/ds7h9l4xo/image/upload/v1787373123/ffvelo_wpgci5.jpg"
@@ -231,56 +228,61 @@ const AboutUs = () => {
                             className="max-h-[120px] max-w-[180px] object-contain mix-blend-multiply"
                         />
                     </div>
-                </div>
+                </div> */}
                 {/* Meet team */}
-                <div className="text-center mt-[3.5rem] mb-[1rem] py-[0.5rem] text-[1.25rem] lg:text-[2rem] text-[#000] tracking-[1.5px] font-semibold font-inter uppercase">
+
+                <div className="text-center mt-[3.5rem] mb-[2rem] py-[0.5rem] text-[1.25rem] lg:text-[2rem] text-[#243b32] tracking-[1.5px] font-semibold font-inter uppercase">
                     {t("aboutUs.meet_team")}
 
-                    <hr className="mx-auto mt-[0.5rem] w-[4rem] border-2 text-[#efb771]" />
+                    <hr className="mx-auto mt-[0.75rem] w-[4rem] border-2 border-[#efb771]" />
                 </div>
-                <div className="grid grid-cols-2 gap-[1.5rem] lg:gap-[4rem] lg:px-[1rem] xl:px-[2rem]">
-                    <div className=" flex-1 flex flex-col lg:flex-row gap-[2rem] items-start overflow-clip">
-                        {/* Image */}
-                        <div className="w-[5rem] h-[5rem] shrink-0">
+
+                <div className="grid grid-cols-2 gap-[1rem] lg:gap-[2rem] lg:px-[1rem] xl:px-[2rem]">
+                    {/* Bich Thuy */}
+                    <div className="group flex flex-col lg:flex-row items-center lg:items-center text-center lg:text-left gap-[1rem] lg:gap-[1.5rem] p-[1rem] lg:p-[1.5rem] rounded-2xl bg-[#fffaf5] border border-[#eee5da] shadow-sm transition-all duration-300 hover:shadow-md">
+                        {/* Avatar */}
+                        <div className="w-[5.5rem] h-[5.5rem] lg:w-[7rem] lg:h-[7rem] shrink-0">
                             <img
-                                src="https://res.cloudinary.com/ds7h9l4xo/image/upload/v1787143825/1787128520896_551057346228966023_551057346228966023_3ce86204f04e30483cced07de2161e4f_vkdlne.jpg"
-                                alt="Thuy Nguyen"
-                                className="w-full h-full rounded-full object-cover"
+                                src="https://res.cloudinary.com/ds7h9l4xo/image/upload/v1796812199/1796811729765_551057346228966023_551057346228966023_47fe8db89e9d8b43ca944675b7acefae_n9sc4q.jpg"
+                                alt="Bich Thuy"
+                                className="w-full h-full rounded-full object-cover border-[3px] border-white shadow-md transition-transform duration-300 group-hover:scale-105"
                             />
                         </div>
-                        <div className="flex flex-col gap-2">
-                            <div className="text-[1rem] font-[500]">Bich Thuy</div>
 
-                            <div className="text-[#d48b32]">{t("aboutUs.sale_fr")} </div>
+                        {/* Information */}
+                        <div className="flex flex-col items-center lg:items-start gap-[0.5rem] min-w-0">
+                            <div className="text-[1rem] lg:text-[1.2rem] font-semibold text-[#243b32]">Bich Thuy</div>
 
-                            {/* <Tooltip title={item?.email}>
-                                    <div className="text-justify leading-[2rem]">{item?.email}</div>
-                                </Tooltip>
-                                <Tooltip title={item?.phone}>
-                                    <div className="text-justify leading-[2rem]">{item?.phone}</div>
-                                </Tooltip> */}
+                            <div className="w-[2rem] border-t border-[#efb771]" />
+
+                            <div className="text-[0.85rem] lg:text-[1rem] leading-[1.6] text-[#c18a45] font-medium">
+                                {t("aboutUs.sale_fr")}
+                            </div>
                         </div>
                     </div>
-                    <div className=" flex-1 flex flex-col lg:flex-row gap-[2rem] items-start overflow-clip">
-                        {/* Image */}
-                        <div className="w-[5rem] h-[5rem] shrink-0">
+
+                    {/* Phuong Hoang */}
+                    <div className="group flex flex-col lg:flex-row items-center lg:items-center text-center lg:text-left gap-[1rem] lg:gap-[1.5rem] p-[1rem] lg:p-[1.5rem] rounded-2xl bg-[#fffaf5] border border-[#eee5da] shadow-sm transition-all duration-300 hover:shadow-md">
+                        {/* Avatar */}
+                        <div className="w-[5.5rem] h-[5.5rem] lg:w-[7rem] lg:h-[7rem] shrink-0">
                             <img
                                 src="https://res.cloudinary.com/ds7h9l4xo/image/upload/v1787143826/1787128784261_551057346228966023_551057346228966023_5f6f8929dabddb5afd1ab13ac82970e3_vcc5bi.jpg"
                                 alt="Phuong Hoang"
-                                className="w-full h-full rounded-full object-cover"
+                                className="w-full h-full rounded-full object-cover border-[3px] border-white shadow-md transition-transform duration-300 group-hover:scale-105"
                             />
                         </div>
-                        <div className="flex flex-col gap-2">
-                            <div className="text-[1rem] font-[500]">Phuong Hoang</div>
 
-                            <div className="text-[#d48b32]">{t("aboutUs.sale_eng")} </div>
+                        {/* Information */}
+                        <div className="flex flex-col items-center lg:items-start gap-[0.5rem] min-w-0">
+                            <div className="text-[1rem] lg:text-[1.2rem] font-semibold text-[#243b32]">
+                                Phuong Hoang
+                            </div>
 
-                            {/* <Tooltip title={item?.email}>
-                                    <div className="text-justify leading-[2rem]">{item?.email}</div>
-                                </Tooltip>
-                                <Tooltip title={item?.phone}>
-                                    <div className="text-justify leading-[2rem]">{item?.phone}</div>
-                                </Tooltip> */}
+                            <div className="w-[2rem] border-t border-[#efb771]" />
+
+                            <div className="text-[0.85rem] lg:text-[1rem] leading-[1.6] text-[#c18a45] font-medium">
+                                {t("aboutUs.sale_eng")}
+                            </div>
                         </div>
                     </div>
                 </div>
