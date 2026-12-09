@@ -243,7 +243,7 @@ const AboutUs = () => {
                         {/* Avatar */}
                         <div className="w-[5.5rem] h-[5.5rem] lg:w-[7rem] lg:h-[7rem] shrink-0">
                             <img
-                                src="https://res.cloudinary.com/ds7h9l4xo/image/upload/v1796812199/1796811729765_551057346228966023_551057346228966023_47fe8db89e9d8b43ca944675b7acefae_n9sc4q.jpg"
+                                src="https://res.cloudinary.com/ds7h9l4xo/image/upload/v1796812749/1796811729765_551057346228966023_551057346228966023_47fe8db89e9d8b43ca944675b7acefae_n9sc4q.jpg"
                                 alt="Bich Thuy"
                                 className="w-full h-full rounded-full object-cover border-[3px] border-white shadow-md transition-transform duration-300 group-hover:scale-105"
                             />
