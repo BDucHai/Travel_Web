@@ -120,7 +120,7 @@ const AboutUs = () => {
 
     const teamImages = [
         {
-            src: "https://res.cloudinary.com/ds7h9l4xo/image/upload/v1796812749/1796811729765_551057346228966023_551057346228966023_47fe8db89e9d8b43ca944675b7acefae_n9sc4q.jpg",
+            src: "https://res.cloudinary.com/ds7h9l4xo/image/upload/v1796814479/1796813448024_551057346228966023_551057346228966023_7ef98fca5f495414f4a5220b9b2e7a46_f9uaz1.jpg",
         },
         {
             src: "https://res.cloudinary.com/ds7h9l4xo/image/upload/v1787143826/1787128784261_551057346228966023_551057346228966023_5f6f8929dabddb5afd1ab13ac82970e3_vcc5bi.jpg",
