@@ -3,6 +3,8 @@ import { useState } from "react";
 import { Trans, useTranslation } from "react-i18next";
 import { imgReason } from "../assets/images";
 import ContactModalFrm from "../Components/ContactModalFrm";
+import Lightbox from "yet-another-react-lightbox";
+import "yet-another-react-lightbox/styles.css";
 // import ContactModalFrm from "../Components/ContactModalFrm";
 
 // import useSWR from "swr";
@@ -112,6 +114,19 @@ const AboutUs = () => {
             description: t("aboutUs.satisfaction_desc"),
         },
     ];
+
+    const [openLightbox, setOpenLightbox] = useState(false);
+    const [currentImage, setCurrentImage] = useState(0);
+
+    const teamImages = [
+        {
+            src: "https://res.cloudinary.com/ds7h9l4xo/image/upload/v1796812749/1796811729765_551057346228966023_551057346228966023_47fe8db89e9d8b43ca944675b7acefae_n9sc4q.jpg",
+        },
+        {
+            src: "https://res.cloudinary.com/ds7h9l4xo/image/upload/v1787143826/1787128784261_551057346228966023_551057346228966023_5f6f8929dabddb5afd1ab13ac82970e3_vcc5bi.jpg",
+        },
+    ];
+
     return (
         <>
             <div className="relative w-full max-h-[450px] text-[1rem]">
@@ -243,9 +258,13 @@ const AboutUs = () => {
                         {/* Avatar */}
                         <div className="w-[5.5rem] h-[5.5rem] lg:w-[7rem] lg:h-[7rem] shrink-0">
                             <img
-                                src="https://res.cloudinary.com/ds7h9l4xo/image/upload/v1796812749/1796811729765_551057346228966023_551057346228966023_47fe8db89e9d8b43ca944675b7acefae_n9sc4q.jpg"
+                                src={teamImages[0]?.src}
                                 alt="Bich Thuy"
-                                className="w-full h-full rounded-full object-cover border-[3px] border-white shadow-md transition-transform duration-300 group-hover:scale-105"
+                                onClick={() => {
+                                    setCurrentImage(0);
+                                    setOpenLightbox(true);
+                                }}
+                                className="w-full h-full rounded-full object-cover cursor-pointer hover:opacity-90 transition"
                             />
                         </div>
 
@@ -266,9 +285,13 @@ const AboutUs = () => {
                         {/* Avatar */}
                         <div className="w-[5.5rem] h-[5.5rem] lg:w-[7rem] lg:h-[7rem] shrink-0">
                             <img
-                                src="https://res.cloudinary.com/ds7h9l4xo/image/upload/v1787143826/1787128784261_551057346228966023_551057346228966023_5f6f8929dabddb5afd1ab13ac82970e3_vcc5bi.jpg"
+                                src={teamImages[1]?.src}
                                 alt="Phuong Hoang"
-                                className="w-full h-full rounded-full object-cover border-[3px] border-white shadow-md transition-transform duration-300 group-hover:scale-105"
+                                onClick={() => {
+                                    setCurrentImage(1);
+                                    setOpenLightbox(true);
+                                }}
+                                className="w-full h-full rounded-full object-cover cursor-pointer hover:opacity-90 transition"
                             />
                         </div>
 
@@ -286,6 +309,13 @@ const AboutUs = () => {
                         </div>
                     </div>
                 </div>
+
+                <Lightbox
+                    open={openLightbox}
+                    close={() => setOpenLightbox(false)}
+                    slides={teamImages}
+                    index={currentImage}
+                />
 
                 <hr className="mt-[2rem] text-[#bc8b3869]" />
 
